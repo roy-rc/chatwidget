@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Demo - Chat Widget Seguro</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 Chat Widget Seguro</h1>
+        <p>
+            Bienvenido a la demo de nuestro widget de chat con características de seguridad avanzadas.
+            Haz clic en el botón flotante en la esquina inferior derecha para iniciar una conversación.
+        </p>
+        
+        <div class="features">
+            <div class="feature">
+                <div class="feature-icon">🔒</div>
+                <div class="feature-title">Autenticación</div>
+                <div class="feature-desc">Tokens de sesión seguros</div>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">⚡</div>
+                <div class="feature-title">Rate Limiting</div>
+                <div class="feature-desc">Protección contra spam</div>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">🛡️</div>
+                <div class="feature-title">Validación</div>
+                <div class="feature-desc">Sanitización de entrada</div>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">🌐</div>
+                <div class="feature-title">CORS</div>
+                <div class="feature-desc">Dominios permitidos</div>
+            </div>
+        </div> 
+    </div>
+    
+    <footer>
+        🔐 Conexión segura | Powered by Node.js + Express
+    </footer>
+    
+    <!-- Widget de Chat Seguro -->
+    <script 
+        src="./widget-secure.js" 
+        data-api-key="MI-API-KEY-SECRETA"
+        data-api-url="http://localhost:3000/api">
+    </script>
+</body>
+</html>

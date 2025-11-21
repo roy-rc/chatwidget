@@ -1,0 +1,20 @@
+{
+  "name": "chatwidget",
+  "version": "2.0.0",
+  "description": "Chat Widget Seguro con autenticación por tokens y protección contra bots",
+  "main": "server-secure.js",
+  "scripts": {
+    "test": "node test-security.js",
+    "start": "node server-secure.js",
+    "serve": "npx serve . -l 3001"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0"
+  }
+}

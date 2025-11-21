@@ -1,0 +1,36 @@
+# Variables de entorno - NO SUBIR A GIT
+.env
+
+# Node
+node_modules/
+*.log
+npm-debug.log*
+
+# Sistema
+.DS_Store
+
+# Archivos ofuscados (generados)
+widget-obfuscated.js
+*.min.js
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Temporal
+.cache/
+.temp/
+dist/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Sistema
+Thumbs.db
+ehthumbs.db
+Desktop.ini
